@@ -1,0 +1,31 @@
+# Environment Variables
+.env
+
+# Vector Database
+chroma_db/
+
+# Cloned Repositories
+repos/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store

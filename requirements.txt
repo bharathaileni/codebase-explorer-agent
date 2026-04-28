@@ -1,0 +1,7 @@
+gitpython
+chromadb
+onnxruntime
+google-genai
+groq
+python-dotenv
+streamlit
