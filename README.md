@@ -57,7 +57,7 @@ An AI-powered agent that lets you **explore and ask natural language questions a
 ### 1. Clone & Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/codebase-explorer-agent.git
+git clone https://github.com/bharathaileni/codebase-explorer-agent.git
 cd codebase-explorer-agent
 python -m venv venv
 venv\Scripts\activate        # Windows
